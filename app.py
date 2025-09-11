@@ -10,7 +10,7 @@ import os
 
 
 load_dotenv()
-app = Flask(___name___)
+app = Flask(__name__)
 logging.basicConfig(level=logging.INFO)
 
 CHANNEL_ACCESS_TOKEN = os.getenv('CHANNEL_ACCESS_TOKEN')
